@@ -76,11 +76,12 @@ webos_layers = [
 ('meta-webos-backports-5.1',  34, 'https://github.com/webosose/meta-webosose.git',          '', ''),
 ('meta-webos-backports-5.2',  35, 'https://github.com/webosose/meta-webosose.git',          '', ''),
 
-('meta-webos',                40, 'https://github.com/flowergom/meta-webosose.git',          'branch=flowergom/master,commit=8b54ae5206f', ''),
+('meta-webos',                40, 'https://github.com/flowergom/meta-webosose.git',          'branch=flowergom/master', ''),
 
 ('meta-raspberrypi',          50, 'https://github.com/agherzan/meta-raspberrypi.git',       'branch=scarthgap,commit=2c646d29912', ''),
 ('meta-webos-raspberrypi',    51, 'https://github.com/webosose/meta-webosose.git',          '', ''),
 ('meta-webos-virtualization', 53, 'https://github.com/webosose/meta-webosose.git',          '', ''),
 
 ('meta-security',             76, 'https://git.yoctoproject.org/git/meta-security',         'branch=scarthgap,commit=bc865c5276c', ''),
+('meta-drone'   ,             80, 'git@github.com:flowergom/meta-drone.git',                'branch=master', ''),
 ]
